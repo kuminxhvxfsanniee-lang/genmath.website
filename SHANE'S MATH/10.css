@@ -1,0 +1,53 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    font-family: monospace;
+}
+ul {
+    list-style: none;
+    background-color: green;
+}
+ul li {
+    display: inline-block;
+    position: relative;
+}
+ul li a {
+    display: block;
+    padding: 15px 30px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+    margin-left: 10px;
+}
+ul li ul.dropdown li {
+    display: block;
+}
+ul li ul.dropdown {
+    width: 100%;
+    background: color #000;
+    position: absolute;
+    z-index: 999;
+    display: none;
+}
+ul li a:hover {
+    background: rgb(6, 223, 6);
+}
+ul li:hover ul.dropdown {
+    display: block
+}
+.wrapper {
+	width: 80%;
+	margin: 50px auto;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+	grid-gap: 10px;
+}
+.wrapper img {
+	width: 100%;
+	cursor: pointer;
+	transition: 1s ease;
+}
+.p{
+  align-items: center;
+  justify-content: center;
+}
